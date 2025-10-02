@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('bends');document.getElementById('addBend').onclick=()=>{const d=document.createElement('div');d.textContent='bend';b.appendChild(d);};});
